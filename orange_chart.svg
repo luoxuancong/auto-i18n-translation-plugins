@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="orangeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF8C00;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFB347;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="barGradient" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF4500;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FF6347;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF7F50;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#orangeGradient)"/>
+  
+  <!-- Chart area background -->
+  <rect x="100" y="80" width="600" height="350" fill="rgba(255,255,255,0.1)" rx="10"/>
+  
+  <!-- Bars -->
+  <rect x="120" y="380" width="60" height="60" fill="url(#barGradient)" rx="5"/>
+  <rect x="200" y="350" width="60" height="90" fill="url(#barGradient)" rx="5"/>
+  <rect x="280" y="320" width="60" height="120" fill="url(#barGradient)" rx="5"/>
+  <rect x="360" y="290" width="60" height="150" fill="url(#barGradient)" rx="5"/>
+  <rect x="440" y="260" width="60" height="180" fill="url(#barGradient)" rx="5"/>
+  <rect x="520" y="230" width="60" height="210" fill="url(#barGradient)" rx="5"/>
+  <rect x="600" y="200" width="60" height="240" fill="url(#barGradient)" rx="5"/>
+  
+  <!-- Arrow -->
+  <path d="M 150 400 L 650 200" stroke="white" stroke-width="8" fill="none" filter="url(#glow)"/>
+  <polygon points="650,200 640,190 640,210" fill="white" filter="url(#glow)"/>
+  
+  <!-- Title -->
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-shadow="2px 2px 4px rgba(0,0,0,0.3)">Orange-Themed Growth Chart</text>
+  
+  <!-- Labels -->
+  <text x="150" y="470" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Q1</text>
+  <text x="230" y="470" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Q2</text>
+  <text x="310" y="470" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Q3</text>
+  <text x="390" y="470" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Q4</text>
+  <text x="470" y="470" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Q5</text>
+  <text x="550" y="470" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Q6</text>
+  <text x="630" y="470" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Q7</text>
+  
+  <!-- Trend text -->
+  <text x="650" y="120" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-shadow="1px 1px 2px rgba(0,0,0,0.3)">↗ Growing Trend</text>
+</svg>

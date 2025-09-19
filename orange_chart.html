@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange-Themed Bar Chart</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #FF8C00, #FFA500, #FFB347);
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .chart-container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .chart-title {
+            text-align: center;
+            color: white;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .chart {
+            position: relative;
+            width: 600px;
+            height: 400px;
+            margin: 0 auto;
+        }
+        
+        .bar {
+            position: absolute;
+            bottom: 0;
+            background: linear-gradient(to top, #FF4500, #FF6347, #FF7F50);
+            border-radius: 8px 8px 0 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .bar:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+        
+        .bar:nth-child(1) { left: 50px; width: 60px; height: 60px; }
+        .bar:nth-child(2) { left: 130px; width: 60px; height: 90px; }
+        .bar:nth-child(3) { left: 210px; width: 60px; height: 120px; }
+        .bar:nth-child(4) { left: 290px; width: 60px; height: 150px; }
+        .bar:nth-child(5) { left: 370px; width: 60px; height: 180px; }
+        .bar:nth-child(6) { left: 450px; width: 60px; height: 210px; }
+        .bar:nth-child(7) { left: 530px; width: 60px; height: 240px; }
+        
+        .arrow {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            width: 0;
+            height: 0;
+            border-left: 20px solid transparent;
+            border-right: 20px solid transparent;
+            border-bottom: 200px solid rgba(255, 255, 255, 0.9);
+            transform: rotate(15deg);
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.8));
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.8)); }
+            to { filter: drop-shadow(0 0 20px rgba(255, 255, 255, 1)); }
+        }
+        
+        .arrow::after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -15px;
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-bottom: 150px solid rgba(255, 255, 255, 0.7);
+        }
+        
+        .labels {
+            position: absolute;
+            bottom: -30px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: space-around;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .trend-text {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: white;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="chart-container">
+        <h1 class="chart-title">Orange-Themed Growth Chart</h1>
+        <div class="chart">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="arrow"></div>
+            <div class="trend-text">↗ Growing Trend</div>
+            <div class="labels">
+                <span>Q1</span>
+                <span>Q2</span>
+                <span>Q3</span>
+                <span>Q4</span>
+                <span>Q5</span>
+                <span>Q6</span>
+                <span>Q7</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+    
